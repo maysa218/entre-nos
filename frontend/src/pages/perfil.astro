@@ -1,0 +1,158 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Escolha seu perfil | Entre Nós">
+
+  <main class="pagina-perfil">
+
+    <a href="/" class="logo">entre<span>nós.</span></a>
+
+    <section class="conteudo">
+
+      <span class="etiqueta">SEJA BEM-VINDO(A)</span>
+
+      <h1>Como você deseja participar?</h1>
+
+      <p>
+        Escolha como deseja fazer parte da nossa rede
+        de apoio emocional.
+      </p>
+
+      <div class="opcoes">
+
+        <a href="/chat?perfil=estudante" class="card">
+          <div class="icone">💜</div>
+
+          <h2>Quero desabafar</h2>
+
+          <p>
+            Estou buscando alguém para me ouvir
+            e oferecer acolhimento.
+          </p>
+
+          <span class="acao">Buscar acolhimento →</span>
+        </a>
+
+        <a href="/chat?perfil=ouvinte" class="card">
+          <div class="icone">🤝</div>
+
+          <h2>Quero acolher</h2>
+
+          <p>
+            Quero oferecer meu tempo, minha
+            atenção e minha escuta.
+          </p>
+
+          <span class="acao">Oferecer apoio →</span>
+        </a>
+
+      </div>
+
+      <a href="/" class="voltar">← Voltar para o início</a>
+
+    </section>
+
+  </main>
+
+</BaseLayout>
+
+<style>
+  .pagina-perfil {
+    min-height: 100vh;
+    padding: 35px 8%;
+    background: #F8F5FB;
+  }
+
+  .logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #594275;
+  }
+
+  .logo span {
+    color: #A98ACD;
+  }
+
+  .conteudo {
+    max-width: 850px;
+    margin: 75px auto;
+    text-align: center;
+  }
+
+  .etiqueta {
+    color: #8064A8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    color: #443454;
+    font-size: 38px;
+    margin: 15px 0;
+  }
+
+  .conteudo > p {
+    color: #796E83;
+    margin-bottom: 45px;
+  }
+
+  .opcoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    border: 1px solid #E8DDF2;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #8064A822;
+  }
+
+  .icone {
+    font-size: 45px;
+    margin-bottom: 15px;
+  }
+
+  .card h2 {
+    color: #594275;
+    margin-bottom: 12px;
+  }
+
+  .card p {
+    color: #796E83;
+    line-height: 1.7;
+    margin-bottom: 25px;
+  }
+
+  .acao {
+    color: #8064A8;
+    font-weight: bold;
+  }
+
+  .voltar {
+    display: inline-block;
+    margin-top: 40px;
+    color: #8064A8;
+  }
+
+  @media (max-width: 650px) {
+    .opcoes {
+      grid-template-columns: 1fr;
+    }
+
+    h1 {
+      font-size: 30px;
+    }
+  }
+</style>

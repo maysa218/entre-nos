@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+
+const { title = "Entre Nós" } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Uma rede anônima de apoio emocional para estudantes." />
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>

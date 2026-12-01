@@ -1,0 +1,302 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Entre Nós | Apoio Emocional">
+
+  <header class="cabecalho">
+    <a href="/" class="logo">entre<span>nós.</span></a>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+    </nav>
+
+    <a href="#inicio" class="botao-menu">Começar</a>
+  </header>
+
+  <main>
+    <section class="inicio" id="inicio">
+
+      <div class="conteudo">
+        <span class="etiqueta">UM ESPAÇO DE ACOLHIMENTO</span>
+
+        <h1>
+          Você não precisa passar por tudo
+          <span>sozinho.</span>
+        </h1>
+
+        <p>
+          Um espaço seguro para compartilhar seus sentimentos,
+          encontrar acolhimento e perceber que sempre existe
+          alguém disposto a ouvir.
+        </p>
+
+        <a href="/perfil" class="botao-principal">
+            Começar agora →
+            </a>
+
+        <small>
+          Sua privacidade é importante. Aqui, o acolhimento começa
+          pelo respeito.
+        </small>
+      </div>
+
+      <div class="imagem">
+        <div class="cartao-mensagem">
+          <span>💜</span>
+          <h3>Você merece ser ouvido.</h3>
+          <p>Um espaço de escuta, respeito e compreensão.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+      <span class="etiqueta">SOBRE O ENTRE NÓS</span>
+
+      <h2>Um espaço onde ouvir também é cuidar.</h2>
+
+      <p>
+        O Entre Nós é uma rede de apoio emocional desenvolvida
+        para aproximar estudantes por meio do acolhimento
+        anônimo e da escuta respeitosa.
+      </p>
+    </section>
+
+    <section class="como-funciona" id="como-funciona">
+      <span class="etiqueta">COMO FUNCIONA</span>
+
+      <h2>O primeiro passo é simples.</h2>
+
+      <div class="cartoes">
+        <article>
+          <span>01</span>
+          <h3>Escolha seu papel</h3>
+          <p>Seja um estudante em busca de apoio ou um ouvinte.</p>
+        </article>
+
+        <article>
+          <span>02</span>
+          <h3>Inicie uma conversa</h3>
+          <p>Compartilhe seus sentimentos em um ambiente respeitoso.</p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>Encontre acolhimento</h3>
+          <p>Tenha um espaço de escuta e compreensão.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Entre Nós © 2026 — Um espaço de acolhimento.</p>
+  </footer>
+
+</BaseLayout>
+
+<style>
+  .cabecalho {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+  }
+
+  .logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #594275;
+  }
+
+  .logo span {
+    color: #A98ACD;
+  }
+
+  nav {
+    display: flex;
+    gap: 30px;
+  }
+
+  nav a {
+    color: #594275;
+    font-size: 14px;
+  }
+
+  .botao-menu, .botao-principal {
+    background: #8064A8;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+  }
+
+  .inicio {
+    min-height: 570px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: #F3EDF9;
+  }
+
+  .conteudo {
+    max-width: 560px;
+  }
+
+  .etiqueta {
+    color: #8064A8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #443454;
+    margin: 20px 0;
+  }
+
+  h1 span {
+    color: #9271BA;
+  }
+
+  .conteudo p, .sobre p {
+    color: #71677B;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+
+  .conteudo small {
+    display: block;
+    margin-top: 25px;
+    color: #796E83;
+  }
+
+  .imagem {
+    width: 400px;
+    min-height: 350px;
+    background: linear-gradient(135deg, #CDB9E4, #A68BC9);
+    border-radius: 45% 45% 30px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cartao-mensagem {
+    background: white;
+    padding: 35px;
+    margin: 20px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 35px #59427522;
+  }
+
+  .cartao-mensagem span {
+    font-size: 38px;
+  }
+
+  .cartao-mensagem h3 {
+    color: #594275;
+    margin: 15px 0;
+  }
+
+  .cartao-mensagem p {
+    color: #82768E;
+  }
+
+  .sobre, .como-funciona {
+    padding: 80px 10%;
+    text-align: center;
+  }
+
+  .sobre h2, .como-funciona h2 {
+    color: #594275;
+    font-size: 32px;
+    margin: 15px 0;
+  }
+
+  .sobre p {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .como-funciona {
+    background: #F8F5FB;
+  }
+
+  .cartoes {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .cartoes article {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+  }
+
+  .cartoes article span {
+    color: #9877BD;
+    font-size: 25px;
+    font-weight: bold;
+  }
+
+  .cartoes h3 {
+    color: #594275;
+    margin: 15px 0;
+  }
+
+  .cartoes p {
+    color: #796E83;
+    line-height: 1.7;
+  }
+
+  footer {
+    padding: 25px;
+    text-align: center;
+    background: #594275;
+    color: white;
+  }
+
+  @media (max-width: 750px) {
+    .cabecalho {
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav {
+      order: 3;
+      width: 100%;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .inicio {
+      flex-direction: column;
+      padding: 55px 7%;
+    }
+
+    h1 {
+      font-size: 36px;
+    }
+
+    .imagem {
+      width: 100%;
+    }
+
+    .cartoes {
+      flex-direction: column;
+    }
+  }
+</style>

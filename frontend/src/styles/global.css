@@ -1,0 +1,38 @@
+
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FAF8FC;
+  color: #30283B;
+  line-height: 1.6;
+}
+
+/* CORES DO PROJETO */
+:root {
+  --roxo-principal: #8064A8;
+  --roxo-escuro: #594275;
+  --lilas: #EDE5F5;
+  --fundo: #FAF8FC;
+  --branco: #FFFFFF;
+  --texto: #30283B;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BOTÕES */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
