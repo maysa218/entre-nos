@@ -1,0 +1,318 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Sobre | Entre Nós">
+
+  <header class="cabecalho">
+    <a href="/" class="logo">entre<span>nós.</span></a>
+
+    <nav>
+      <a href="/">Início</a>
+      <a href="/sobre">Sobre</a>
+      <a href="/como-funciona">Como funciona</a>
+    </nav>
+
+    <a href="/perfil" class="botao">Começar</a>
+  </header>
+
+  <main>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="apresentacao">
+      <span class="etiqueta">CONHEÇA NOSSA PLATAFORMA</span>
+
+      <h1>Sobre o <span>Entre Nós</span></h1>
+
+      <p>
+        Um espaço criado para aproximar pessoas por meio
+        da escuta, do respeito e do acolhimento.
+      </p>
+    </section>
+
+    <!-- NOSSA HISTÓRIA -->
+    <section class="conteudo">
+
+      <div class="historia">
+        <span class="etiqueta">NOSSA HISTÓRIA</span>
+
+        <h2>Por que o Entre Nós existe?</h2>
+
+        <p>
+          O Entre Nós surgiu com o propósito de oferecer
+          aos estudantes um espaço de acolhimento, onde
+          possam compartilhar seus sentimentos sem precisar
+          revelar sua identidade.
+        </p>
+
+        <p>
+          Acreditamos que a escuta respeitosa e a empatia
+          podem contribuir para tornar o ambiente escolar
+          mais acolhedor.
+        </p>
+      </div>
+
+      <div class="destaque">
+        <span class="coracao">💜</span>
+
+        <h3>Ninguém precisa enfrentar tudo sozinho.</h3>
+
+        <p>
+          Aqui, cada conversa começa com respeito,
+          compreensão e disposição para ouvir.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- NOSSOS VALORES -->
+    <section class="valores">
+
+      <span class="etiqueta">NOSSOS PRINCÍPIOS</span>
+
+      <h2>O que nos orienta</h2>
+
+      <div class="cards">
+
+        <article>
+          <span>🔒</span>
+          <h3>Privacidade</h3>
+          <p>
+            Respeito à identidade e à privacidade
+            dos participantes.
+          </p>
+        </article>
+
+        <article>
+          <span>🤝</span>
+          <h3>Empatia</h3>
+          <p>
+            Escuta sem julgamentos e respeito
+            aos sentimentos.
+          </p>
+        </article>
+
+        <article>
+          <span>💜</span>
+          <h3>Acolhimento</h3>
+          <p>
+            Um ambiente de apoio e compreensão
+            entre estudantes.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="final">
+      <h2>Vamos construir um espaço melhor juntos?</h2>
+
+      <p>
+        Faça parte dessa rede de escuta e acolhimento.
+      </p>
+
+      <a href="/perfil" class="botao-final">
+        Começar agora →
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    Entre Nós © 2026 — Um espaço de acolhimento.
+  </footer>
+
+</BaseLayout>
+
+<style>
+  .cabecalho {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+  }
+
+  .logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #594275;
+    text-decoration: none;
+  }
+
+  .logo span {
+    color: #A98ACD;
+  }
+
+  nav {
+    display: flex;
+    gap: 30px;
+  }
+
+  nav a {
+    color: #594275;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  nav a:hover {
+    color: #A98ACD;
+  }
+
+  .botao,
+  .botao-final {
+    background: #8064A8;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    text-decoration: none;
+  }
+
+  .apresentacao {
+    background: #F3EDF9;
+    text-align: center;
+    padding: 100px 10%;
+  }
+
+  .etiqueta {
+    color: #8064A8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    color: #443454;
+    font-size: 45px;
+    margin: 20px 0;
+  }
+
+  h1 span {
+    color: #9271BA;
+  }
+
+  .apresentacao p {
+    color: #71677B;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+  }
+
+  .conteudo {
+    padding: 85px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  h2 {
+    color: #594275;
+    font-size: 30px;
+    margin: 15px 0;
+  }
+
+  .historia p {
+    color: #796E83;
+    line-height: 1.9;
+    margin-bottom: 15px;
+  }
+
+  .destaque {
+    background: #F3EDF9;
+    padding: 45px;
+    border-radius: 25px;
+    text-align: center;
+  }
+
+  .coracao {
+    font-size: 45px;
+  }
+
+  .destaque h3 {
+    color: #594275;
+    margin: 15px 0;
+    font-size: 23px;
+  }
+
+  .destaque p {
+    color: #796E83;
+    line-height: 1.7;
+  }
+
+  .valores {
+    background: #FAF8FC;
+    text-align: center;
+    padding: 80px 10%;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .cards article {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #5942750A;
+  }
+
+  .cards article span {
+    font-size: 35px;
+  }
+
+  .cards h3 {
+    color: #594275;
+    margin: 15px 0;
+  }
+
+  .cards p {
+    color: #796E83;
+    line-height: 1.7;
+  }
+
+  .final {
+    text-align: center;
+    padding: 75px 20px;
+  }
+
+  .final p {
+    color: #796E83;
+    margin-bottom: 30px;
+  }
+
+  footer {
+    background: #594275;
+    color: white;
+    text-align: center;
+    padding: 25px;
+  }
+
+  @media (max-width: 700px) {
+    .conteudo {
+      grid-template-columns: 1fr;
+    }
+
+    .cards {
+      grid-template-columns: 1fr;
+    }
+
+    nav {
+      gap: 12px;
+    }
+
+    h1 {
+      font-size: 34px;
+    }
+
+    .cabecalho {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  }
+</style>
